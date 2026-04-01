@@ -43,7 +43,7 @@ sns.set_style("darkgrid")
 
 """<h1>Extração da amostra para treinar o modelo</h1>"""
 
-df_amostra = pd.read_csv('/content/complaints_100k.csv')
+df_amostra = pd.read_csv('./content/complaints_100k.csv')
 
 df_amostra.info()
 
